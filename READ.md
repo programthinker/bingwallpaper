@@ -2509,3 +2509,5 @@ BingWallPaper-2026-11-27-夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州�
 BingWallPaper-2026-11-27-Two wild tom turkeys-4K.jpg&&https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg
 BingWallPaper-2026-11-28-捷克布拉格老城区与伏尔塔瓦河-4K.jpg&&https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg
 BingWallPaper-2026-11-28-Butte at sunset, Face Canyon, Lake Powell, Utah-4K.jpg&&https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg
+BingWallPaper-2026-11-29-俯瞰挪威特罗姆瑟的索马若伊大桥-4K.jpg&&https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg
+BingWallPaper-2026-11-29-Old town and Vltava River, Prague, Czechia-4K.jpg&&https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg
