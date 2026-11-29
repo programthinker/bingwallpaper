@@ -2511,3 +2511,5 @@ BingWallPaper-2026-11-28-捷克布拉格老城区与伏尔塔瓦河-4K.jpg&&http
 BingWallPaper-2026-11-28-Butte at sunset, Face Canyon, Lake Powell, Utah-4K.jpg&&https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg
 BingWallPaper-2026-11-29-俯瞰挪威特罗姆瑟的索马若伊大桥-4K.jpg&&https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg
 BingWallPaper-2026-11-29-Old town and Vltava River, Prague, Czechia-4K.jpg&&https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg
+BingWallPaper-2026-11-30-奎雷英，特罗特尼什半岛，斯凯岛，苏格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg
+BingWallPaper-2026-11-30-Sommarøy Bridge from above, Tromso, Norway-4K.jpg&&https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg
