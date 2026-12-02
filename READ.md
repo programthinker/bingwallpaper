@@ -2515,3 +2515,5 @@ BingWallPaper-2026-11-30-奎雷英，特罗特尼什半岛，斯凯岛，苏格�
 BingWallPaper-2026-11-30-Sommarøy Bridge from above, Tromso, Norway-4K.jpg&&https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg
 BingWallPaper-2026-12-01-帝企鹅，毛德皇后地，南极洲-4K.jpg&&https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg
 BingWallPaper-2026-12-01-The Quiraing, Trotternish, Isle of Skye, Scotland-4K.jpg&&https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg
+BingWallPaper-2026-12-02-瓦莱塔历史名城，马耳他-4K.jpg&&https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg
+BingWallPaper-2026-12-02-Emperor penguins, Queen Maud Land, Antarctica-4K.jpg&&https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg
