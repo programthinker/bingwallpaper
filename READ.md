@@ -2517,3 +2517,5 @@ BingWallPaper-2026-12-01-帝企鹅，毛德皇后地，南极洲-4K.jpg&&https:/
 BingWallPaper-2026-12-01-The Quiraing, Trotternish, Isle of Skye, Scotland-4K.jpg&&https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg
 BingWallPaper-2026-12-02-瓦莱塔历史名城，马耳他-4K.jpg&&https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg
 BingWallPaper-2026-12-02-Emperor penguins, Queen Maud Land, Antarctica-4K.jpg&&https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg
+BingWallPaper-2026-12-03-拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度-4K.jpg&&https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg
+BingWallPaper-2026-12-04-Indian banyan tree on arch ruin, Ranthambore National Park, India-4K.jpg&&https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg
