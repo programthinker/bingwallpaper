@@ -2519,3 +2519,5 @@ BingWallPaper-2026-12-02-瓦莱塔历史名城，马耳他-4K.jpg&&https://cn.bi
 BingWallPaper-2026-12-02-Emperor penguins, Queen Maud Land, Antarctica-4K.jpg&&https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg
 BingWallPaper-2026-12-03-拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度-4K.jpg&&https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg
 BingWallPaper-2026-12-04-Indian banyan tree on arch ruin, Ranthambore National Park, India-4K.jpg&&https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg
+BingWallPaper-2026-12-05-鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国-4K.jpg&&https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg
+BingWallPaper-2026-12-05-Cheetah female and cub, Samburu, Kenya-4K.jpg&&https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg
