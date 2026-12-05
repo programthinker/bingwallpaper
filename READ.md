@@ -2521,3 +2521,5 @@ BingWallPaper-2026-12-03-拱门遗迹上的孟加拉榕，伦滕波尔国家公�
 BingWallPaper-2026-12-04-Indian banyan tree on arch ruin, Ranthambore National Park, India-4K.jpg&&https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg
 BingWallPaper-2026-12-05-鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国-4K.jpg&&https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg
 BingWallPaper-2026-12-05-Cheetah female and cub, Samburu, Kenya-4K.jpg&&https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg
+BingWallPaper-2026-12-06-俯瞰多瑙河的渔人堡，布达佩斯，匈牙利-4K.jpg&&https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg
+BingWallPaper-2026-12-06-Bowman's Beach Mangrove Canal, Sanibel Island, Florida-4K.jpg&&https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg
