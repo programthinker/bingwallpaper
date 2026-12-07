@@ -2525,3 +2525,5 @@ BingWallPaper-2026-12-06-俯瞰多瑙河的渔人堡，布达佩斯，匈牙利-
 BingWallPaper-2026-12-06-Bowman's Beach Mangrove Canal, Sanibel Island, Florida-4K.jpg&&https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg
 BingWallPaper-2026-12-07-喀纳斯冬日雪景，新疆，中国-4K.jpg&&https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg
 BingWallPaper-2026-12-07-Fisherman's Bastion overlooking the Danube, Budapest, Hungary-4K.jpg&&https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg
+BingWallPaper-2026-12-08-北极光下白雪覆盖的森林，莱维，拉普兰，芬兰-4K.jpg&&https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg
+BingWallPaper-2026-12-08-American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii-4K.jpg&&https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg
