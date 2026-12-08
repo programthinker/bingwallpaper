@@ -2527,3 +2527,5 @@ BingWallPaper-2026-12-07-喀纳斯冬日雪景，新疆，中国-4K.jpg&&https:/
 BingWallPaper-2026-12-07-Fisherman's Bastion overlooking the Danube, Budapest, Hungary-4K.jpg&&https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg
 BingWallPaper-2026-12-08-北极光下白雪覆盖的森林，莱维，拉普兰，芬兰-4K.jpg&&https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg
 BingWallPaper-2026-12-08-American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii-4K.jpg&&https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg
+BingWallPaper-2026-12-09-阿波罗神庙，锡德古城，安塔利亚，土耳其-4K.jpg&&https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg
+BingWallPaper-2026-12-09-Snow-covered forest under the Northern Lights, Levi, Lapland, Finland-4K.jpg&&https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg
