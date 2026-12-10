@@ -2529,3 +2529,5 @@ BingWallPaper-2026-12-08-北极光下白雪覆盖的森林，莱维，拉普兰�
 BingWallPaper-2026-12-08-American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii-4K.jpg&&https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg
 BingWallPaper-2026-12-09-阿波罗神庙，锡德古城，安塔利亚，土耳其-4K.jpg&&https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg
 BingWallPaper-2026-12-09-Snow-covered forest under the Northern Lights, Levi, Lapland, Finland-4K.jpg&&https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg
+BingWallPaper-2026-12-10-黎明时分的黇鹿，柴郡，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg
+BingWallPaper-2026-12-10-Temple of Apollo in Side, Antalya, Türkiye-4K.jpg&&https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg
