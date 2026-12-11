@@ -2531,3 +2531,5 @@ BingWallPaper-2026-12-09-阿波罗神庙，锡德古城，安塔利亚，土耳�
 BingWallPaper-2026-12-09-Snow-covered forest under the Northern Lights, Levi, Lapland, Finland-4K.jpg&&https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg
 BingWallPaper-2026-12-10-黎明时分的黇鹿，柴郡，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg
 BingWallPaper-2026-12-10-Temple of Apollo in Side, Antalya, Türkiye-4K.jpg&&https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg
+BingWallPaper-2026-12-11-喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度-4K.jpg&&https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg
+BingWallPaper-2026-12-11-Fallow deer at dawn, Cheshire, England-4K.jpg&&https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg
