@@ -2533,3 +2533,5 @@ BingWallPaper-2026-12-10-黎明时分的黇鹿，柴郡，英格兰-4K.jpg&&http
 BingWallPaper-2026-12-10-Temple of Apollo in Side, Antalya, Türkiye-4K.jpg&&https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg
 BingWallPaper-2026-12-11-喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度-4K.jpg&&https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg
 BingWallPaper-2026-12-11-Fallow deer at dawn, Cheshire, England-4K.jpg&&https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg
+BingWallPaper-2026-12-12-一品红植株-4K.jpg&&https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg
+BingWallPaper-2026-12-12-Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India-4K.jpg&&https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg
