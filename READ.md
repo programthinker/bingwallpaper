@@ -2537,3 +2537,5 @@ BingWallPaper-2026-12-12-一品红植株-4K.jpg&&https://cn.bing.com/th?id=OHR.P
 BingWallPaper-2026-12-12-Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India-4K.jpg&&https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg
 BingWallPaper-2026-12-13-夕阳下的冰岛马-4K.jpg&&https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg
 BingWallPaper-2026-12-13-Poinsettia plant-4K.jpg&&https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg
+BingWallPaper-2026-12-14-暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国-4K.jpg&&https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg
+BingWallPaper-2026-12-14-Icelandic horses at sunset-4K.jpg&&https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg
