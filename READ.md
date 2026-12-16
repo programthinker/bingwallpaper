@@ -2543,3 +2543,5 @@ BingWallPaper-2026-12-15-圣诞集市，拉芬纳峡谷，黑森林，德国-4K.
 BingWallPaper-2026-12-15-Common redpoll perched in alder during a snowstorm in New York-4K.jpg&&https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg
 BingWallPaper-2026-12-16-日出时的云杉林与群山，波克卢卡，斯洛文尼亚-4K.jpg&&https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg
 BingWallPaper-2026-12-16-Christmas market in the Ravenna Gorge, Black Forest, Germany-4K.jpg&&https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg
+BingWallPaper-2026-12-17-第一只见川桥梁，福岛县，日本-4K.jpg&&https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg
+BingWallPaper-2026-12-17-Spruce forest and mountains at sunrise, Pokljuka, Slovenia-4K.jpg&&https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg
