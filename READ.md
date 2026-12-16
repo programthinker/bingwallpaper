@@ -2541,3 +2541,5 @@ BingWallPaper-2026-12-14-暴风雪中栖息在桤木上的白腰朱顶雀，纽�
 BingWallPaper-2026-12-14-Icelandic horses at sunset-4K.jpg&&https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg
 BingWallPaper-2026-12-15-圣诞集市，拉芬纳峡谷，黑森林，德国-4K.jpg&&https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg
 BingWallPaper-2026-12-15-Common redpoll perched in alder during a snowstorm in New York-4K.jpg&&https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg
+BingWallPaper-2026-12-16-日出时的云杉林与群山，波克卢卡，斯洛文尼亚-4K.jpg&&https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg
+BingWallPaper-2026-12-16-Christmas market in the Ravenna Gorge, Black Forest, Germany-4K.jpg&&https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg
