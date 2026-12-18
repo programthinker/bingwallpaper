@@ -2547,3 +2547,5 @@ BingWallPaper-2026-12-17-第一只见川桥梁，福岛县，日本-4K.jpg&&http
 BingWallPaper-2026-12-17-Spruce forest and mountains at sunrise, Pokljuka, Slovenia-4K.jpg&&https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg
 BingWallPaper-2026-12-18-韦内雷港，拉斯佩齐亚，意大利-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg
 BingWallPaper-2026-12-18-First Tadami River Bridge, Fukushima Prefecture, Japan-4K.jpg&&https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg
+BingWallPaper-2026-12-18-韦内雷港，拉斯佩齐亚，意大利-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg
+BingWallPaper-2026-12-19-Porto Venere, La Spezia, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg
