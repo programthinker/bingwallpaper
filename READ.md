@@ -2549,3 +2549,5 @@ BingWallPaper-2026-12-18-韦内雷港，拉斯佩齐亚，意大利-4K.jpg&&http
 BingWallPaper-2026-12-18-First Tadami River Bridge, Fukushima Prefecture, Japan-4K.jpg&&https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg
 BingWallPaper-2026-12-18-韦内雷港，拉斯佩齐亚，意大利-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg
 BingWallPaper-2026-12-19-Porto Venere, La Spezia, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg
+BingWallPaper-2026-12-19-两只正在爬树的大熊猫，四川省，中国-4K.jpg&&https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg
+BingWallPaper-2026-12-20-Two giant pandas climbing a tree, Sichuan, China-4K.jpg&&https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg
