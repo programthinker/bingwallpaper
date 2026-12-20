@@ -2551,3 +2551,5 @@ BingWallPaper-2026-12-18-韦内雷港，拉斯佩齐亚，意大利-4K.jpg&&http
 BingWallPaper-2026-12-19-Porto Venere, La Spezia, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg
 BingWallPaper-2026-12-19-两只正在爬树的大熊猫，四川省，中国-4K.jpg&&https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg
 BingWallPaper-2026-12-20-Two giant pandas climbing a tree, Sichuan, China-4K.jpg&&https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg
+BingWallPaper-2026-12-20-哈姆诺伊上空的北极光，挪威-4K.jpg&&https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg
+BingWallPaper-2026-12-21-Aurora borealis over Hamnøy in Norway-4K.jpg&&https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg
