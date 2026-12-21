@@ -2553,3 +2553,5 @@ BingWallPaper-2026-12-19-两只正在爬树的大熊猫，四川省，中国-4K.
 BingWallPaper-2026-12-20-Two giant pandas climbing a tree, Sichuan, China-4K.jpg&&https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg
 BingWallPaper-2026-12-20-哈姆诺伊上空的北极光，挪威-4K.jpg&&https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg
 BingWallPaper-2026-12-21-Aurora borealis over Hamnøy in Norway-4K.jpg&&https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg
+BingWallPaper-2026-12-22-七孔桥，昆明湖，颐和园，北京，中国-4K.jpg&&https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg
+BingWallPaper-2026-12-22-The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China-4K.jpg&&https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg
