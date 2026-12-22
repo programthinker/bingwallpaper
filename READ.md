@@ -2555,3 +2555,5 @@ BingWallPaper-2026-12-20-哈姆诺伊上空的北极光，挪威-4K.jpg&&https:/
 BingWallPaper-2026-12-21-Aurora borealis over Hamnøy in Norway-4K.jpg&&https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg
 BingWallPaper-2026-12-22-七孔桥，昆明湖，颐和园，北京，中国-4K.jpg&&https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg
 BingWallPaper-2026-12-22-The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China-4K.jpg&&https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg
+BingWallPaper-2026-12-23-穹顶餐厅，爱丁堡，苏格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg
+BingWallPaper-2026-12-23-Holiday lights on Cape Neddick Light in York, Maine-4K.jpg&&https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg
