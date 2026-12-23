@@ -2557,3 +2557,5 @@ BingWallPaper-2026-12-22-七孔桥，昆明湖，颐和园，北京，中国-4K.
 BingWallPaper-2026-12-22-The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China-4K.jpg&&https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg
 BingWallPaper-2026-12-23-穹顶餐厅，爱丁堡，苏格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg
 BingWallPaper-2026-12-23-Holiday lights on Cape Neddick Light in York, Maine-4K.jpg&&https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg
+BingWallPaper-2026-12-24-圣诞集市上的雪花球，萨尔茨堡，奥地利-4K.jpg&&https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg
+BingWallPaper-2026-12-24-The Dome restaurant in Edinburgh, Scotland-4K.jpg&&https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg
