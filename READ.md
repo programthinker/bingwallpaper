@@ -2563,3 +2563,5 @@ BingWallPaper-2026-12-25-冬日里的驯鹿，拉普兰大区，芬兰-4K.jpg&&h
 BingWallPaper-2026-12-25-Snow globes at a Christmas market in Salzburg, Austria-4K.jpg&&https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg
 BingWallPaper-2026-12-26-峰区国家公园，德比郡，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg
 BingWallPaper-2026-12-26-Reindeer in winter, Lapland, Finland-4K.jpg&&https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg
+BingWallPaper-2026-12-26-峰区国家公园，德比郡，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg
+BingWallPaper-2026-12-27-Peak District National Park, Derbyshire, England-4K.jpg&&https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg
