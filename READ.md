@@ -2565,3 +2565,5 @@ BingWallPaper-2026-12-26-峰区国家公园，德比郡，英格兰-4K.jpg&&http
 BingWallPaper-2026-12-26-Reindeer in winter, Lapland, Finland-4K.jpg&&https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg
 BingWallPaper-2026-12-26-峰区国家公园，德比郡，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg
 BingWallPaper-2026-12-27-Peak District National Park, Derbyshire, England-4K.jpg&&https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg
+BingWallPaper-2026-12-28-萨斯巴胡神庙，瓜廖尔堡，中央邦，印度-4K.jpg&&https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg
+BingWallPaper-2026-12-28-Aurora borealis over Ilulissat, Greenland-4K.jpg&&https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg
