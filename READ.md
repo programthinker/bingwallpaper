@@ -2569,3 +2569,5 @@ BingWallPaper-2026-12-28-萨斯巴胡神庙，瓜廖尔堡，中央邦，印度-
 BingWallPaper-2026-12-28-Aurora borealis over Ilulissat, Greenland-4K.jpg&&https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg
 BingWallPaper-2026-12-29-巧克力山，薄荷岛，菲律宾-4K.jpg&&https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg
 BingWallPaper-2026-12-29-Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India-4K.jpg&&https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg
+BingWallPaper-2026-12-30-卡拉肖堡，阿布鲁佐大区，意大利-4K.jpg&&https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg
+BingWallPaper-2026-12-30-Chocolate Hills in Bohol, Philippines-4K.jpg&&https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg
