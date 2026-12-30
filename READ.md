@@ -2571,3 +2571,5 @@ BingWallPaper-2026-12-29-巧克力山，薄荷岛，菲律宾-4K.jpg&&https://cn
 BingWallPaper-2026-12-29-Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India-4K.jpg&&https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg
 BingWallPaper-2026-12-30-卡拉肖堡，阿布鲁佐大区，意大利-4K.jpg&&https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg
 BingWallPaper-2026-12-30-Chocolate Hills in Bohol, Philippines-4K.jpg&&https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg
+BingWallPaper-2026-12-31-跨年夜午夜的大本钟，伦敦，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg
+BingWallPaper-2026-12-31-Rocca Calascio castle, Abruzzo, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg
