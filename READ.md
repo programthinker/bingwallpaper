@@ -2573,3 +2573,5 @@ BingWallPaper-2026-12-30-卡拉肖堡，阿布鲁佐大区，意大利-4K.jpg&&h
 BingWallPaper-2026-12-30-Chocolate Hills in Bohol, Philippines-4K.jpg&&https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg
 BingWallPaper-2026-12-31-跨年夜午夜的大本钟，伦敦，英格兰-4K.jpg&&https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg
 BingWallPaper-2026-12-31-Rocca Calascio castle, Abruzzo, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg
+BingWallPaper-2027-01-01-在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚-4K.jpg&&https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg
+BingWallPaper-2027-01-01-Big Ben at midnight on New Year's Eve, London, England-4K.jpg&&https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg
