@@ -2575,3 +2575,5 @@ BingWallPaper-2026-12-31-跨年夜午夜的大本钟，伦敦，英格兰-4K.jpg
 BingWallPaper-2026-12-31-Rocca Calascio castle, Abruzzo, Italy-4K.jpg&&https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg
 BingWallPaper-2027-01-01-在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚-4K.jpg&&https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg
 BingWallPaper-2027-01-01-Big Ben at midnight on New Year's Eve, London, England-4K.jpg&&https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg
+BingWallPaper-2027-01-02-倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国-4K.jpg&&https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg
+BingWallPaper-2027-01-02-Lions resting in a tree, Serengeti National Park, Tanzania-4K.jpg&&https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg
